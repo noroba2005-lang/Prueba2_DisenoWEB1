@@ -1,0 +1,97 @@
+body{
+    background-color: beige;
+}
+
+.color_azul_menu{
+    color: rgb(15, 69, 151);
+}
+
+#prueba_section1 {
+    padding-top: 70px;
+    padding-bottom: 70px;
+    text-align: center;
+}
+
+.titulo_section1{
+    color: rgb(15, 69, 151);
+    font-weight: 900;
+}
+
+.foto_blanco_fondo {
+    background-image: url("../img/fondo\ blanco.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+#section2{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.justificar{
+    text-align: justify;
+}
+
+.fondo_logos{
+    background-image: url("../img/logos\ .png");
+    background-size: cover;
+    background-position: center;
+}
+
+.margenlogos{
+    height: 150px;
+}
+
+.margin{
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.social-icons a {
+      display: inline-block;
+      width: 35px;
+      height: 35px;
+      line-height: 35px;
+      text-align: center;
+      margin-left: 8px;
+      background-color: #0077cc;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+footer {
+      background-color: #cce5f8;
+      padding: 20px 50px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 14px;
+      color: #333;
+    }
+
+    footer strong {
+      font-weight: bold;
+    }
+
+    .paddingtp{
+    padding-top: 15px;
+}
+
+#calltoaction{
+    background-color: #2f8dcf;
+    padding-bottom: 40px;
+    padding-top: 70px;
+}
+
+.white{
+    color: white;
+}
+
+#contact{
+    padding-top: 60px;
+    padding-bottom: 60px;
+    text-align: center;
+}
